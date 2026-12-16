@@ -1,0 +1,42 @@
+@charset "UTF-8";
+
+body{
+    background-color: #ffecb4;
+    text-align: center;
+    padding-top: 20px;
+}
+
+a{
+    text-decoration: none;
+    font-size: 1.3em;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ef7148;
+}
+
+a#meio{
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ef7148;
+}
+
+main > div > section{
+    background-color: #f9cd6e;
+    padding: 10px;
+    display: inline-block;
+    margin: 1%;
+}
+
+main > div > section > a{
+    font-size: 1em;
+    color: #f9cd6e;
+    background-color: #ef7148;
+    padding: 3px;
+}
+
+main > div > section > a:hover{
+    background-color: orange;
+}
