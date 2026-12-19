@@ -52,11 +52,11 @@ header{
 }
 
 header > h1{
-    color: white;
+    color: lawngreen;
     font-family: var(--fonte-destaque), cursive;
     padding-top: 30px;
     padding-bottom: 20px;
-    font-size: 3em;
+    font-size: 4em;
     text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.267);
     font-weight: normal;
 }
